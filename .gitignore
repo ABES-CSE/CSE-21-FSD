@@ -1,0 +1,9 @@
+# Exclude all node_modules folders
+node_modules/
+
+# Exclude generated files
+dist/
+build/
+
+# Exclude executable files
+*.exe
